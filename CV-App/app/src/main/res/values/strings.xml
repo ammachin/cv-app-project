@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">CV App</string>
+    <string name="full_name">Full name</string>
+    <string name="job_title">Title</string>
+    <string name="avatar_desc">Generic avatar</string>
+    <string name="call_icon_desc">Call icon</string>
+    <string name="phone_number">(+44) 0000 000 000</string>
+    <string name="email_icon_desc">Email icon</string>
+    <string name="email">example@gmail.com</string>
+    <string name="github_icon_desc">Github icon</string>
+    <string name="github">github.com/username</string>
 </resources>
